@@ -1,0 +1,4 @@
+*.tflite
+*.jpg
+__pycache__/
+venv/
